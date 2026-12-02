@@ -3142,6 +3142,10 @@ body.home-three .wish-finalize-bar {
   }
   body.home-scene-page .topnav-auth { gap: 8px; flex-wrap: nowrap; }
 
+  /* 040（1201）：顶栏加「每日神兽」后，手机宽度下三档字号都放不下（402pt 实测溢出右缘：小 7px / 中 31px / 大 67px，PRO 被截断）。
+     放不下时整组换行并居中——沿用 034 的口径，只是不再只限大字号；多带一层 .app-banner 才压得过上面两条旧规则。 */
+  body.home-scene-page .topnav.app-banner .topnav-auth { flex-wrap: wrap; justify-content: center; align-content: center; }
+
   /* —— 按钮：卵石之圆润 —— */
   .home-module-btn {
     border-radius: var(--r-stone-control);
